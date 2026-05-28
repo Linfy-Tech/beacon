@@ -20,12 +20,12 @@ export default function Footer() {
           linfytech.co.za
         </a>
         <a
-          href="https://github.com/linfordlee14"
+          href="https://github.com/Linfy-Tech/beacon"
           target="_blank"
           rel="noopener noreferrer"
           className="font-mono text-[12px] tracking-[0.04em] text-muted2 transition-colors hover:text-accent"
         >
-          github.com/linfordlee14
+          github.com/Linfy-Tech/beacon
         </a>
       </div>
     </footer>
